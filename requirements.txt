@@ -1,13 +1,5 @@
-# Core LangChain ecosystem (v1.x compatible)
+# requirements.txt
 langchain-core>=1.0.1
 langchain-google-genai>=3.0.0
-
-# Streamlit for the web UI
 streamlit>=1.38.0
-
-# (Optional) If you plan to package/install abc_chat locally
-# This line lets you install your local module in editable mode:
--e .
-
-# Common utilities (safe to include)
-python-dotenv>=1.0.1  # for environment variable loading, optional
+python-dotenv>=1.0.1   # optional
